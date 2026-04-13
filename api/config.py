@@ -10,42 +10,44 @@ from urllib.parse import urlencode
 from wsgiref.handlers import format_date_time
 
 # Xunfei (讯飞) API credentials
-API_KEY = "fd67bbfca70b36cc5bc85672886ffd77"
-APP_ID = "d98849dc"
-API_SECRET = "NzdlMWRhZjQ2Mzc3NDY0MDczZGZjMDk1"
+# 请替换为你自己的讯飞开放平台凭证：https://console.xfyun.cn/
+API_KEY = "YOUR_API_KEY"
+APP_ID = "YOUR_APP_ID"
+API_SECRET = "YOUR_API_SECRET"
 
-# Translation endpoint URLs per language pair
+# 翻译接口 URL，格式：https://itrans.xf-yun.com/v1/its
+# 请根据讯飞开放平台分配的服务地址填写
 TRANS_URL_DICT = {
     'cn': {
-        'de': 'https://experience.api.xf-yun.com/v1/private/saf274ad2',
-        'fr': 'https://experience.api.xf-yun.com/v1/private/saf274ad2',
-        'es': 'https://experience.api.xf-yun.com/v1/private/saf274ad2',
-        'pt': 'https://experience.api.xf-yun.com/v1/private/saf274ad2',
-        'ru': 'https://experience.api.xf-yun.com/v1/private/s4aa9d900',
-        'ar': 'https://experience.api.xf-yun.com/v1/private/sf1c922c9',
-        'ja': 'https://experience.api.xf-yun.com/v1/private/sa40d46a5',
-        'ko': 'https://experience.api.xf-yun.com/v1/private/s61edaa7a',
-        'vi': 'https://experience.api.xf-yun.com/v1/private/sc471c018',
-        'en': 'https://experience.api.xf-yun.com/v1/private/sfc834703',
-        'it': 'https://experience.api.xf-yun.com/v1/private/seb6ca32a',
-        'hi': 'https://experience.api.xf-yun.com/v1/private/sa2c18024',
-        'th': 'https://experience.api.xf-yun.com/v1/private/se0c03fce',
+        'de': 'YOUR_CN_DE_URL',
+        'fr': 'YOUR_CN_FR_URL',
+        'es': 'YOUR_CN_ES_URL',
+        'pt': 'YOUR_CN_PT_URL',
+        'ru': 'YOUR_CN_RU_URL',
+        'ar': 'YOUR_CN_AR_URL',
+        'ja': 'YOUR_CN_JA_URL',
+        'ko': 'YOUR_CN_KO_URL',
+        'vi': 'YOUR_CN_VI_URL',
+        'en': 'YOUR_CN_EN_URL',
+        'it': 'YOUR_CN_IT_URL',
+        'hi': 'YOUR_CN_HI_URL',
+        'th': 'YOUR_CN_TH_URL',
     },
-    'de': {'cn': 'https://experience.api.xf-yun.com/v1/private/sec612217'},
-    'fr': {'cn': 'https://experience.api.xf-yun.com/v1/private/sec612217'},
-    'es': {'cn': 'https://experience.api.xf-yun.com/v1/private/sec612217'},
-    'pt': {'cn': 'https://experience.api.xf-yun.com/v1/private/sec612217'},
-    'ru': {'cn': 'https://experience.api.xf-yun.com/v1/private/s82ccb4b0'},
-    'ar': {'cn': 'https://experience.api.xf-yun.com/v1/private/s864ed30d'},
-    'ja': {'cn': 'https://experience.api.xf-yun.com/v1/private/sc90916e0'},
-    'ko': {'cn': 'https://experience.api.xf-yun.com/v1/private/s3fa3b37c'},
-    'vi': {'cn': 'https://experience.api.xf-yun.com/v1/private/s563bd9da'},
-    'en': {'cn': 'https://experience.api.xf-yun.com/v1/private/se0ef6bfb'},
-    'it': {'cn': 'https://experience.api.xf-yun.com/v1/private/s1ad43c8c'},
-    'hi': {'cn': 'https://experience.api.xf-yun.com/v1/private/s080aa847'},
-    'th': {'cn': 'https://experience.api.xf-yun.com/v1/private/sa49b8fe6'},
+    'de': {'cn': 'YOUR_DE_CN_URL'},
+    'fr': {'cn': 'YOUR_FR_CN_URL'},
+    'es': {'cn': 'YOUR_ES_CN_URL'},
+    'pt': {'cn': 'YOUR_PT_CN_URL'},
+    'ru': {'cn': 'YOUR_RU_CN_URL'},
+    'ar': {'cn': 'YOUR_AR_CN_URL'},
+    'ja': {'cn': 'YOUR_JA_CN_URL'},
+    'ko': {'cn': 'YOUR_KO_CN_URL'},
+    'vi': {'cn': 'YOUR_VI_CN_URL'},
+    'en': {'cn': 'YOUR_EN_CN_URL'},
+    'it': {'cn': 'YOUR_IT_CN_URL'},
+    'hi': {'cn': 'YOUR_HI_CN_URL'},
+    'th': {'cn': 'YOUR_TH_CN_URL'},
 }
 
 # NLU (chat/dialog) endpoint
-NLU_BASE_URL = 'http://athena.openspeech.cn/athena/iss'
-NLU_APP_ID = '5bb06670'
+NLU_BASE_URL = 'YOUR_NLU_BASE_URL'
+NLU_APP_ID = 'YOUR_NLU_APP_ID'

@@ -37,11 +37,11 @@ def trans(textOri, srclan, dstlan):
     body = {
         "header": {
             "app_id": APP_ID,
-            "uid": "3976979589",
-            "did": "SR08232194000020",
-            "imei": "866402031869366",
-            "imsi": "460026495272910",
-            "mac": "6c:92:bf:65:c6:14",
+            "uid": "YOUR_UID",
+            "did": "YOUR_DID",
+            "imei": "YOUR_IMEI",
+            "imsi": "YOUR_IMSI",
+            "mac": "YOUR_MAC",
             "net_type": "wifi",
             "net_isp": "CMCC",
             "status": 3,

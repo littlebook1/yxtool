@@ -24,3 +24,10 @@ mvTemp/
 # 环境
 .env
 *.log
+
+# 翻译缓存（运行时必需，不纳入版本控制）
+data/
+mult.json
+
+# Claude Code 工作目录
+.claude/
